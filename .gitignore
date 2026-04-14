@@ -1,0 +1,12 @@
+.venv/
+
+data/bronze/
+data/warehouse/
+
+.ivy2/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.DS_Store
